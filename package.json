@@ -4,7 +4,7 @@
   "devDependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "shadow-cljs": "^2.20.12"
+    "shadow-cljs": "^3.4.11"
   },
   "dependencies": {
     "@js-joda/core": "3.2.0",
